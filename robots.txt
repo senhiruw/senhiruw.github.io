@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://senhiruw.github.io/sitemap.xml
